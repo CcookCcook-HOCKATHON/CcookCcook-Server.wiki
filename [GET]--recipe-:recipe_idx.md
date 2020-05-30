@@ -17,6 +17,7 @@
 | ------ | ------ | ------ | --------- |
 | recipe_title |  레시피 제목  | String |  NON-NULL   |
 | recipe_like|  좋아요| INT|  NON-NULL   |
+| recipe_category|  카테고리| INT |  NON-NULL   |
 | recipe_img |  레시피 이미지  | String |  NON-NULL   |
 | recipe_des|  이미지별 설명| String |  NON-NULL   |
 
@@ -26,21 +27,27 @@
 ```json
 {
     "status": 200,
-    "message": "상세페이지 정보 조회 성공",
-    "data": [
-         "recipe_title" : "기가막힌 된장찌개",
-         "recipe_like" : 3,
-        "detail" : [
+    "success": true,
+    "message": "성공",
+    "data": {
+        "recipe": [
             {
-           "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_ des ": "소금을 어쩌고"
-         },
-        {
-           "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_des": "설탕을 어쩌고"
-         }
+                "recipe_title": "aaa",
+                "recipe_like": 7,
+                "recipe_category": 1
+            }
+        ],
+        "detailImg": [
+            {
+                "recipe_img": "https://ccookccook.s3.ap-northeast-2.amazonaws.com/24c312f82313faaf1e4d5ef98761efcb1.jpg",
+                "recipe_des": "ddddd"
+            },
+            {
+                "recipe_img": "https://ccookccook.s3.ap-northeast-2.amazonaws.com/24c312f82313faaf1e4d5ef98761efcb1.jpg",
+                "recipe_des": "eee"
+            }
         ]
-    ]
+    }
 }
 ```
 #### 실패
