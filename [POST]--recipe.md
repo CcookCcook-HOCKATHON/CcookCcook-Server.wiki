@@ -12,11 +12,11 @@
     "detail" : [
          {
             "recipe_img" : "http://kjdsnksdn",
-            "recipe_content" :"sdfsdfsg"
+            "recipe_des" :"sdfsdfsg"
          },
          {
             "recipe_img" : "http://kjdsnksdn",
-            "recipe_content" :"sdfsdfsg"
+            "recipe_des" :"sdfsdfsg"
          },
     ]
 }
