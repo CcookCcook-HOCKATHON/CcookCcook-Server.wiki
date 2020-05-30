@@ -18,7 +18,7 @@
 | recipe_title |  레시피 제목  | String |  NON-NULL   |
 | recipe_like|  좋아요| INT|  NON-NULL   |
 | recipe_img |  레시피 이미지  | String |  NON-NULL   |
-| recipe_content|  이미지별 설명| String |  NON-NULL   |
+| recipe_des|  이미지별 설명| String |  NON-NULL   |
 
 
 
