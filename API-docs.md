@@ -31,7 +31,7 @@
 - [[GET] /user/like/:filter_idx](https://github.com/SOPT-HACKATHON-LIGHTNING/Server/wiki/[GET]--user-like-:filter_idx)
     - 좋아요 글 ( 필터 적용)
 
-- [[GET] /user/recipe]([https://github.com/SOPT-HACKATHON-LIGHTNING/Server/wiki/[GET]--user-recipe](https://github.com/SOPT-HACKATHON-LIGHTNING/Server/wiki/%5BGET%5D--user-recipe))
+- [[GET] /user/recipe](https://github.com/SOPT-HACKATHON-LIGHTNING/Server/wiki/%5BGET%5D--user-recipe)
     - 내가 쓴 글
 
 - [[GET] /user/recipe/:filter_idx](https://github.com/SOPT-HACKATHON-LIGHTNING/Server/wiki/[GET]--user-recipe-:filter_idx)
