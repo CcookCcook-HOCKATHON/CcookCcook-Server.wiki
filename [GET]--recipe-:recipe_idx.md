@@ -33,11 +33,11 @@
         "detail" : [
             {
            "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_ content ": "소금을 어쩌고"
+           "recipe_ des ": "소금을 어쩌고"
          },
         {
            "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_ content ": "설탕을 어쩌고"
+           "recipe_des": "설탕을 어쩌고"
          }
         ]
     ]
