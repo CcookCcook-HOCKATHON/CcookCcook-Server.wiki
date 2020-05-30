@@ -29,7 +29,7 @@
            "recipe_img": "http://asdfkljasdfk..askdjfkls",
            "recipe_name ": "기가막힌 김치찌개",
            "recipe_like" : 6
-         },
+         }
     ]
 }
 ```
