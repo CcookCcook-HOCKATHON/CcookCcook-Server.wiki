@@ -25,18 +25,19 @@
 ```json
 {
     "status": 200,
-    "message": "홈화면 카테고리별 조회 성공",
+    "success": true,
+    "message": "성공",
     "data": [
         {
-           "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_name ": "기가막힌 된장찌개",
-           "recipe_like" : 3
-         },
+            "recipe_title": "???? ????",
+            "recipe_like": 0,
+            "recipe_img": "http://kjdsnksdn"
+        },
         {
-           "recipe_img": "http://asdfkljasdfk..askdjfkls",
-           "recipe_name ": "기가막힌 김치찌개",
-           "recipe_like" : 6
-         },
+            "recipe_title": "bbb",
+            "recipe_like": 8,
+            "recipe_img": "https://ccookccook.s3.ap-northeast-2.amazonaws.com/24c312f82313faaf1e4d5ef98761efcb1.jpg"
+        }
     ]
 }
 ```
