@@ -8,7 +8,7 @@
 ```json
 {
     "recipe_title" : "기가막힌 된장찌개",
-    "recipe_category" : "양식",
+    "recipe_category" : 1,
     "detail" : [
          {
             "recipe_img" : "http://kjdsnksdn",
